@@ -4,7 +4,7 @@ Repeats the quest "Revenge of the Ooze" to farm MSP in GBFR
 
 <img width="480" alt="image" src="https://github.com/user-attachments/assets/34799e76-4b12-4d38-870f-6ef78642d38d" />
 
-I want to preface this that the script is not 100% perfect in efficiency, but it does work for me. The amount of slimes you end up killing up to the mercy of Full Assist 
+I want to preface this that the script is not 100% perfect in efficiency, but it does work for me. The amount of slimes you end up killing is up to the mercy of Full Assist 
 You are absolutely free to make any changes
 
 # Instructions
